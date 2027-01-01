@@ -8,5 +8,6 @@
     <item type="dimen" format="float" name="layout_display_ratio">0.4</item>
     <item type="dimen" format="float" name="layout_pads_ratio">0.6</item>
 
-    <item type="dimen" format="float" name="layout_advanced_pad_ratio">0.33</item>
+    <!-- On a small screen, such as one on the back of a phone, only the input pad fits. -->
+    <item type="dimen" format="float" name="layout_advanced_pad_ratio">0</item>
 </resources>
